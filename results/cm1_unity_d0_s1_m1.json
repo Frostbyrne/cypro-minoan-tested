@@ -1,0 +1,201 @@
+{
+ "C": 20,
+ "NPERM": 100,
+ "DRAWS": 10,
+ "sizes": {
+  "CM3": 225,
+  "CM2": 1101,
+  "CM1": 585
+ },
+ "pairs": {
+  "CM1 vs CM2": {
+   "cm": {
+    "jsd": 0.07485552677591296,
+    "z": 12.656869297611504,
+    "p": 0.009900990099009901,
+    "tokens": [
+     585,
+     1101
+    ]
+   },
+   "panel": {
+    "same-random (LB KN)": {
+     "z_median": -0.17340245017725975,
+     "z_min": -1.0490705106082328,
+     "z_max": 0.764498101840573
+    },
+    "LB KN vs PY (same language, other site)": {
+     "z_median": 7.4587442632805985,
+     "z_min": 4.76495740740433,
+     "z_max": 9.652706365784262
+    },
+    "LA tablets vs non-tablets (same language, other medium)": {
+     "z_median": 10.497876539071433,
+     "z_min": 9.292514255906841,
+     "z_max": 13.121424638323214
+    },
+    "LA vs LB (different language, cognate script)": {
+     "z_median": 20.834341610382705,
+     "z_min": 15.300983533204239,
+     "z_max": 23.65159932816165
+    },
+    "LB one series vs other LB (same language, narrow archive/genre)": {
+     "z_median": 11.496379909015886,
+     "z_min": 4.403595542308887,
+     "z_max": 30.7926788689339,
+     "series": [
+      "KN X",
+      "PY An",
+      "PY Cn",
+      "PY Eb",
+      "PY Ep",
+      "PY Jn"
+     ]
+    }
+   }
+  },
+  "CM2 vs CM3": {
+   "cm": {
+    "jsd": 0.08319596445048066,
+    "z": 4.936181304314998,
+    "p": 0.009900990099009901,
+    "tokens": [
+     1101,
+     225
+    ]
+   },
+   "panel": {
+    "same-random (LB KN)": {
+     "z_median": -0.8064475370029105,
+     "z_min": -1.8301869274487312,
+     "z_max": 0.8074008577278691
+    },
+    "LB KN vs PY (same language, other site)": {
+     "z_median": -0.8796036622317748,
+     "z_min": -2.192391027518136,
+     "z_max": -0.02603720701821755
+    },
+    "LA tablets vs non-tablets (same language, other medium)": {
+     "z_median": 5.049756037762438,
+     "z_min": 2.2035213881815414,
+     "z_max": 8.566263836489188
+    },
+    "LA vs LB (different language, cognate script)": {
+     "z_median": 6.269034631354879,
+     "z_min": 3.2399514169053507,
+     "z_max": 12.451974850380228
+    },
+    "LB one series vs other LB (same language, narrow archive/genre)": {
+     "z_median": 6.7801415869077255,
+     "z_min": -1.6473962879072832,
+     "z_max": 17.743085254221555,
+     "series": [
+      "KN X",
+      "PY An",
+      "PY Cn",
+      "PY Eb",
+      "PY Ep",
+      "PY Jn"
+     ]
+    }
+   }
+  },
+  "CM1 vs CM3": {
+   "cm": {
+    "jsd": 0.07331202764582828,
+    "z": -0.03651272083634452,
+    "p": 0.5148514851485149,
+    "tokens": [
+     585,
+     225
+    ]
+   },
+   "panel": {
+    "same-random (LB KN)": {
+     "z_median": -0.5853627889500973,
+     "z_min": -2.1216935989472616,
+     "z_max": 0.23580628006988086
+    },
+    "LB KN vs PY (same language, other site)": {
+     "z_median": -0.602899644229116,
+     "z_min": -1.6712323235868476,
+     "z_max": 0.539676944964496
+    },
+    "LA tablets vs non-tablets (same language, other medium)": {
+     "z_median": 5.750841269367311,
+     "z_min": 2.537355836688858,
+     "z_max": 7.146113270028887
+    },
+    "LA vs LB (different language, cognate script)": {
+     "z_median": 5.547058114429468,
+     "z_min": 3.8505565421467822,
+     "z_max": 8.245385247995937
+    },
+    "LB one series vs other LB (same language, narrow archive/genre)": {
+     "z_median": 2.1519327283696836,
+     "z_min": -1.751387611275481,
+     "z_max": 7.779856957161077,
+     "series": [
+      "KN Fp",
+      "KN X",
+      "KN Ga",
+      "KN As",
+      "KN Od",
+      "KN Dl",
+      "KN F",
+      "KN V",
+      "KN Vc",
+      "KN Xd",
+      "KN Sc",
+      "KN Uf",
+      "KN L",
+      "KN Fh",
+      "KN C",
+      "KN Lc",
+      "KN Ld",
+      "KN Ak",
+      "KN Ap",
+      "KN Dd",
+      "KN Dk",
+      "KN Bk",
+      "KN So",
+      "KN Dc",
+      "KN Da",
+      "KN De",
+      "KN Db",
+      "KN Dv",
+      "KN Sd",
+      "PY Aa",
+      "PY Ab",
+      "PY Ad",
+      "PY An",
+      "PY Aq",
+      "PY Cn",
+      "PY Ea",
+      "PY Eb",
+      "PY En",
+      "PY Eo",
+      "PY Ep",
+      "PY Eq",
+      "PY Es",
+      "PY Fn",
+      "PY Fr",
+      "PY Jn",
+      "PY Ma",
+      "PY Na",
+      "PY Sa",
+      "PY Ta",
+      "PY Ub",
+      "PY Un",
+      "PY Vn",
+      "TH Fq",
+      "TH Gp",
+      "TH Of",
+      "MY Ge"
+     ]
+    }
+   }
+  }
+ },
+ "dedup": 0
+}
