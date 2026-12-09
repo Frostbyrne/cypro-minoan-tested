@@ -1,5 +1,7 @@
 # Cypro-Minoan, tested: is CM2 the same script and language as CM1?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011798.svg)](https://doi.org/10.5281/zenodo.25011798)
+
 Cypro-Minoan (Late Bronze Age Cyprus and Ugarit, c. 1550–1050 BCE) is undeciphered. Since Masson it has been divided into CM1 (most Cypriot texts), CM2 (three long clay tablets from Enkomi) and CM3 (texts from Ugarit). Opinions differ:
 - Olivier and Ferrara treat it as one script with variation by medium.
 - Duhoux (2010) judged CM1 and CM2 more likely to record different languages.
