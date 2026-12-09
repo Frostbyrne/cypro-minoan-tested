@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Is Cypro-Minoan one script/language? Calibrated sign-distribution tests of CM1/CM2/CM3 against Linear A/B controls (site, medium, archive, language)"
+authors:
+  - name: "Frostbyrne"
+version: "1.0.1"
+date-released: "2026-12-09"
+repository-code: "https://github.com/Frostbyrne/cypro-minoan-tested"
